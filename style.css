@@ -1,0 +1,11 @@
+button{
+    display: flex;
+    margin: 0 auto;
+    align-content: center;
+    border-radius: 4px;
+    font-weight: 900;
+    font-size: medium;
+    margin-top: 10px;
+    color: rgb(6, 6, 152);
+    margin-bottom: 10px;
+}
